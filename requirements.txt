@@ -12,3 +12,4 @@ langchain-core
 mcp
 pytest
 bandit
+gradio
