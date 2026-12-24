@@ -9,7 +9,8 @@ from app.security import check_prompt_injection, redact_pii, sanitize_output
 
 load_dotenv()
 
-MODEL_NAME = "llama-3.1-8b-instant"
+MODEL_NAME = "openai/gpt-oss-20b"
+
 
 
 class GraphState(TypedDict, total=False):
