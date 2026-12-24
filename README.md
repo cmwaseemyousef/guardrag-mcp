@@ -1,3 +1,14 @@
+---
+title: GuardRAG MCP
+emoji: 🛡️
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+app_file: app.py
+pinned: false
+---
+
+
 # GuardRAG MCP 🛡️
 
 A lightweight, production-oriented **Secure Agentic RAG Engine & Model Context Protocol (MCP) Server** built with Python, FastAPI, LangGraph, Qdrant, and BM25.
