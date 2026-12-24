@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+qdrant-client
+
+rank-bm25
+pypdf
+groq
+langgraph
+langchain-core
+mcp
+pytest
+bandit
