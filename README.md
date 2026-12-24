@@ -53,7 +53,7 @@ Evaluated using `python -m evals.run_eval`:
 
 ```bash
 # 1. Clone and enter directory
-git clone [https://github.com/cmwaseemyousef/guardrag-mcp.git](https://github.com/cmwaseemyousef/guardrag-mcp.git)
+git clone https://github.com/cmwaseemyousef/guardrag-mcp.git
 cd guardrag-mcp
 
 # 2. Create virtual environment & install packages
@@ -67,7 +67,7 @@ cp .env.example .env
 
 # 4. Run FastAPI server
 uvicorn app.main:app --reload
-# Open [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+# Open http://127.0.0.1:8000/docs
 
 # 5. Run security benchmarks & tests
 python -m pytest -v
