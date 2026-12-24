@@ -11,6 +11,14 @@ pinned: false
 
 # GuardRAG MCP 🛡️
 
+[![Live Demo on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Live%20Demo-blue)](https://huggingface.co/spaces/cmwaseemyousef/guardrag-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.12+](https://img.shields.io/badge/Python-3.12+-yellow.svg)](https://www.python.org/)
+[![Security: GuardRAG](https://img.shields.io/badge/OWASP-LLM%20Guardrails-red.svg)](https://github.com/cmwaseemyousef/guardrag-mcp)
+
+> 🚀 **Try the Live Demo:** [https://huggingface.co/spaces/cmwaseemyousef/guardrag-mcp](https://huggingface.co/spaces/cmwaseemyousef/guardrag-mcp)
+
+
 A lightweight, production-oriented **Secure Agentic RAG Engine & Model Context Protocol (MCP) Server** built with Python, FastAPI, LangGraph, Qdrant, and BM25.
 
 Designed to demonstrate modern AI/ML engineering practices: **OWASP LLM Security Guardrails**, **Hybrid Retrieval**, **Hallucination Verification**, **Universal MCP Integration**, and **Automated CI/CD Security Scanning**.
