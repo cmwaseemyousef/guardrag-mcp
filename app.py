@@ -7,6 +7,11 @@ rag_engine = HybridRAG()
 graph = build_guardrag_graph(rag_engine)
 
 
+@spaces.GPU
+def _dummy_gpu():
+    pass
+
+
 def ingest_doc(text: str):
     if not text.strip():
         return "⚠️ Please enter some text to ingest."
@@ -14,7 +19,6 @@ def ingest_doc(text: str):
     return f"✅ Successfully indexed {chunks} chunk(s) into Qdrant + BM25."
 
 
-@spaces.GPU
 def ask_guardrag(question: str):
     if not question.strip():
         return "Please enter a question.", "", ""
