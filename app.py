@@ -1,4 +1,5 @@
 import gradio as gr
+import spaces
 from app.graph import build_guardrag_graph
 from app.rag import HybridRAG
 
@@ -13,6 +14,7 @@ def ingest_doc(text: str):
     return f"✅ Successfully indexed {chunks} chunk(s) into Qdrant + BM25."
 
 
+@spaces.GPU
 def ask_guardrag(question: str):
     if not question.strip():
         return "Please enter a question.", "", ""
